@@ -261,3 +261,176 @@ endmodule
 可以的，顶层模块不一定必须要调用其他模块啊
 
 而且他们三个任何一个设置为顶层，都实现了功能
+
+
+如何编译呢？
+
+切换 Top-Level Entity
+
+![1796988881169](image/verilog/1796988881169.png)
+
+![1796988916095](image/verilog/1796988916095.png)
+
+记得点apply再点ok
+
+## 题 2　4选1数据选择器
+
+功能：S[1:0]=00 时 Y=A，01 时 Y=B，10 时 Y=C，11 时 Y=D。
+端口：input A, B, C, D；input [1:0] S；output Y。
+
+要求：
+
+1. 写两版：数据流版用嵌套三目运算符；行为版用 case 语句。
+2. 两版各截一张 RTL 图，比较结构层次。
+3. 行为版必须写 default 分支，并在报告里说明不写会怎样
+
+```Verilog
+module test2(A,B,C,D,S,Y);
+input A,B,C,D;
+input[1:0]S;
+output Y;
+
+assign Y= (S==2'00)A:((S==2'01)B:(S==2'10)C:(S==2'11):D);
+
+endmodule
+```
+
+错误：三目运算符错误，位宽没有b
+嵌套就是在不成立的结果位置继续判断
+
+```Verilog
+module test2(A,B,C,D,S,Y);
+
+input A,B,C,D;
+input [1:0] S;
+output Y;
+
+assign Y = (S == 2'b00) ? A :
+           (S == 2'b01) ? B :
+           (S == 2'b10) ? C : D;
+
+endmodule
+```
+
+```Verilog
+module _bh(A,B,C,D,S,Y);
+input A,B,C,D;
+input [1:0]S;
+output reg Y;
+
+always @(*)begin
+case(S)begin(case不能有begin 只有endcase)
+2'b00:Y=A;
+2'b01:Y=B;
+2'b10:Y=C;
+2'b11:Y=D;//要养成写default的好习惯
+endcase
+end
+endmodule
+```
+
+## 题 3　1 位全加器的三种描述与资源对比
+
+功能：s 为和，co 为进位，满足 a + b + ci。
+端口：input a, b, ci；output s, co。
+要求：
+
+1. 数据流版：一行 assign {co, s} = a + b + ci;。
+2. 行为版：用 case ({a,b,ci}) 把 8 种输入全部列出。
+
+```
+module test3(a,b,ci,s,co);
+input a,b,ci;
+output s,co;
+
+assign{co,s}=a+b+ci;
+endmodule
+
+module test3_1(a,b,ci,s,co);
+input a,b,ci;
+output reg s,co;
+
+always@(*)begin
+case({a,b,ci})
+3'b000:{co,s}=2'b00;
+3'b001:{co,s}=2'b01;
+3'b010:{co,s}=2'b01;
+3'b011:{co,s}=2'b10;
+3'b100:{co,s}=2'b01;
+3'b101:{co,s}=2'b10;
+3'b110:{co,s}=2'b10;
+3'b111:{co,s}=2'b11;
+default:{co,s}=2'b00;
+endcase
+end
+endmodule
+```
+
+
+## 题4　三态缓冲器与高阻态
+功能：en=1 时 d_out 输出 d_in，en=0 时 d_out 为高阻。
+端口：input d_in, en；output d_out。
+要求：
+1. 用 tri 声明输出，用 bufif1 原语实现
+   tri属于net型，wire也属于net型，用于强调三态线，有出现高阻态的可能
+2. 另写一版用条件运算符实现三态（assign 与 1'bz）
+```Verilog
+module test4(d_in,en,d_out);
+input tri d_in,en;
+output d_out;
+
+bufif1(d_out,d_in,en);
+endmodule
+```
+```Verilog
+module test4_1(d_in,en,d_out);
+input d_in,en;
+output tri d_out;
+
+
+assign d_out=en?d_in:z;
+endmodule
+```
+
+## 题目5　七进制计数器
+功能：clk 上升沿且 en=1 时计数值加 1，在 0～6 之间循环；en=0 时计数值保持不变。
+端口：input clk, en；output reg [2:0] Q。模块名 W2C5_学号_exp3_cnt。
+要求：en 的判断写在 always 块内部。
+
+错误：
+1. Q==6时要归0。如果不写归零，则是模八计数器
+2. 赋值要用阻塞赋值
+3. 缺少归零判断
+4. 空else可以省略，也可以写个空else，建议加上注释
+5. 空else后面不能什么都没有然后下面是个end
+6. 位宽写法 Q+1'b1 Q+1
+   
+ ```Verilog
+module W2C5_学号_exp3_cnt(clk, en, Q);
+    input      clk, en;
+    output reg [2:0] Q;
+
+    always @(posedge clk) begin
+        if (en == 1'b1) begin
+            if (Q == 3'd6)
+                Q <= 3'd0;        // 到 6 后下一拍回 0
+            else
+                Q <= Q + 1'b1;    // 否则加 1
+        end
+        // 这里直接不写else  
+        //en == 0 时不赋值，Q 自动保持原值
+        //或者写：else ;
+    
+    end
+endmodule
+
+```
+
+遇到不确定是不是多条，直接加begin end当成c语言里的大括号用
+case比较特殊，case的大框架是
+```Verilog
+case ()
+
+endcase
+```
+如果里面有小语句是多条，也要begin end
