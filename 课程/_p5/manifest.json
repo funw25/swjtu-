@@ -1,0 +1,41 @@
+{
+  "schemaVersion": 1,
+  "backend": "native",
+  "rasterEngine": "pdfium",
+  "source": "saved",
+  "inputPath": "C:\\Users\\fnw\\Desktop\\shudianshiyan_3\\实验3复现题卷.pdf",
+  "sourceSha256": "dc54ee271de9286c28232b81a2a29e3b5b22134080e93dbbbf1d40552d23b9cd",
+  "dpi": 96,
+  "pageCount": 6,
+  "images": [
+    {
+      "index": 1,
+      "page": 1,
+      "path": "C:\\Users\\fnw\\Desktop\\shudianshiyan_3\\_p5\\page-0001.png",
+      "width": 794,
+      "height": 1123,
+      "rectangle": {
+        "x": 0,
+        "y": 0,
+        "width": 793.7333333333333,
+        "height": 1122.5333333333333
+      },
+      "byteLength": 142238
+    },
+    {
+      "index": 2,
+      "page": 2,
+      "path": "C:\\Users\\fnw\\Desktop\\shudianshiyan_3\\_p5\\page-0002.png",
+      "width": 794,
+      "height": 1123,
+      "rectangle": {
+        "x": 0,
+        "y": 0,
+        "width": 793.7333333333333,
+        "height": 1122.5333333333333
+      },
+      "byteLength": 155819
+    }
+  ],
+  "missingFonts": []
+}
