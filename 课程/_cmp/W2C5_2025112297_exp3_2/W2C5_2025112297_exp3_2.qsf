@@ -1,0 +1,40 @@
+set_global_assignment -name FAMILY "Cyclone IV E"
+set_global_assignment -name DEVICE EP4CE6E22C8
+set_global_assignment -name TOP_LEVEL_ENTITY W2C5_2025112297_exp3_2
+set_global_assignment -name ORIGINAL_QUARTUS_VERSION 18.1.0
+set_global_assignment -name PROJECT_CREATION_TIME_DATE "NOV 01, 2026"
+
+set_global_assignment -name VERILOG_FILE W2C5_2025112297_exp3_3.v
+set_global_assignment -name VERILOG_FILE W2C5_2025112297_exp3_1.v
+set_global_assignment -name VERILOG_FILE W2C5_2025112297_exp3_2.v
+
+set_global_assignment -name RESERVE_ASDO_AFTER_CONFIGURATION "USE AS REGULAR IO"
+set_global_assignment -name RESERVE_DATA1_AFTER_CONFIGURATION "USE AS REGULAR IO"
+set_global_assignment -name RESERVE_FLASH_NCE_AFTER_CONFIGURATION "USE AS REGULAR IO"
+set_global_assignment -name RESERVE_DCLK_AFTER_CONFIGURATION "USE AS REGULAR IO"
+set_global_assignment -name RESERVE_DATA0_AFTER_CONFIGURATION "USE AS REGULAR IO"
+set_global_assignment -name RESERVE_NCEO_AFTER_CONFIGURATION "USE AS REGULAR IO"
+
+set_location_assignment PIN_88 -to clk
+set_location_assignment PIN_31 -to en
+set_location_assignment PIN_8 -to Q[2]
+set_location_assignment PIN_144 -to Q[1]
+set_location_assignment PIN_6 -to Q[0]
+set_location_assignment PIN_43 -to codeout[6]
+set_location_assignment PIN_44 -to codeout[5]
+set_location_assignment PIN_39 -to codeout[4]
+set_location_assignment PIN_42 -to codeout[3]
+set_location_assignment PIN_32 -to codeout[2]
+set_location_assignment PIN_33 -to codeout[1]
+set_location_assignment PIN_30 -to codeout[0]
+
+set_global_assignment -name LAST_QUARTUS_VERSION "18.1.0 Lite Edition"
+set_global_assignment -name PARTITION_NETLIST_TYPE SOURCE -section_id Top
+set_global_assignment -name PARTITION_FITTER_PRESERVATION_LEVEL PLACEMENT_AND_ROUTING -section_id Top
+set_global_assignment -name PARTITION_COLOR 16764057 -section_id Top
+set_global_assignment -name MIN_CORE_JUNCTION_TEMP 0
+set_global_assignment -name MAX_CORE_JUNCTION_TEMP 85
+set_global_assignment -name POWER_PRESET_COOLING_SOLUTION "23 MM HEAT SINK WITH 200 LFPM AIRFLOW"
+set_global_assignment -name POWER_BOARD_THERMAL_MODEL "NONE (CONSERVATIVE)"
+set_instance_assignment -name PARTITION_HIERARCHY root_partition -to | -section_id Top
+
