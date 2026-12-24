@@ -1,0 +1,130 @@
+--- TABLE 0 rows=4 cols=4
+   | 实验名称 | Verilog层次化文件设计——汽车流动转向灯电路设计 | Verilog层次化文件设计——汽车流动转向灯电路设计 | Verilog层次化文件设计——汽车流动转向灯电路设计
+   | 姓    名 | 付迪文 | 班    级 | 智能2025-01班
+   | 学    号 | 2025112297 | 时间座号 | 星期二第5讲X6307-24
+   | 预习成绩 |  | 指导老师 | 
+[Normal] 
+[Normal] 一、电路设计（文字或图处加文字说明设计思路，必要时画出电路结构图、状态图等。如使用AI设计，请标明所用AI名称及版本号，列出使用AI时的提示词，并说明你如何确认AI的结果是正确的）
+[List Paragraph] 1、电路设计思路（如用AI，在此说明）
+[List Paragraph] 输入时钟clk_in为 25 MHz，选择开关sel决定输出频率。学号末四位为 2297，末三位为297，因此sel=0时输出 2297 Hz，sel=1时输出297 Hz。使用17位计数器在输入时钟上升沿计数，每一输出周期分别计数10884次或84175次，计数范围为0至N−1。计数值小于高电平计数值时clk_out为高电平，其余时间为低电平；两档高电平计数值分别为 619和58923，对应约70%占空比。切换sel时当前周期可能缩短或延长，随后按新档位稳定输出，测量应避开切换瞬间。
+[List Paragraph] 
+[List Paragraph] 整数分频系数按N=round(25,000,000/f目标)取值。sel=0：N=10884，实际理论频率25,000,000/10884=2296.949651Hz，相对误差(2296.949651−2297)/2297×100%=−0.002192%；高电平计数7619，占空比 7619/10884×100%=70.001838%，与目标相差+0.001838个百分点。sel=1：N=84175，理论频率25,000,000/84175=297.000297 Hz，相对误差 +0.000100%；高电平计数 58923，占空比 58923/84175×100%=70.000594%，与目标相差 +0.000594个百分点。上述误差均小于实验要求的1%。
+[List Paragraph] 
+[List Paragraph] 
+[List Paragraph] 
+[List Paragraph] 
+[List Paragraph] 
+[List Paragraph] 2、电路设计代码（从Quartus中截图粘贴进来，有多段代码的在各段代码前用文字标明代码功能）
+[List Paragraph] 
+[List Paragraph] 
+[List Paragraph] 
+[List Paragraph] 
+[List Paragraph] 
+[List Paragraph] 
+[List Paragraph] 
+[List Paragraph] 
+[List Paragraph] 
+[List Paragraph] 
+[List Paragraph] 
+[List Paragraph] 
+[List Paragraph] 
+[List Paragraph] 
+[List Paragraph] 
+[List Paragraph] 
+[List Paragraph] 
+[List Paragraph] 
+[List Paragraph] 
+[List Paragraph] 
+[List Paragraph] 
+[Normal] 
+[Normal] 二、编译报告（将编译报告内容填入下表）
+--- TABLE 1 rows=6 cols=3
+   | Top-level Entity name | Family | Device
+   |  |  | 
+   | Total logic elements | Total registers | Total pins
+   |  |  | 
+   | Total memory bits | Embedded Multiplier 9-bit elements | Total PLLs
+   |  |  | 
+[Normal] 
+[Normal] 三、引脚分配表（电路中的信号名称->主板器件名称->引脚号PIN）
+--- TABLE 2 rows=13 cols=7
+   | 信号名 | 主板器件 | PIN |  | 信号名 | 主板器件 | PIN
+   |  |  |  |  |  |  | 
+   |  |  |  |  |  |  | 
+   |  |  |  |  |  |  | 
+   |  |  |  |  |  |  | 
+   |  |  |  |  |  |  | 
+   |  |  |  |  |  |  | 
+   |  |  |  |  |  |  | 
+   |  |  |  |  |  |  | 
+   |  |  |  |  |  |  | 
+   |  |  |  |  |  |  | 
+   |  |  |  |  |  |  | 
+   |  |  |  |  |  |  | 
+[Normal] 
+[Normal] 四、电路仿真及分析
+[List Paragraph] 1、电路测试代码（从Quartus中截图粘贴进来，有多段代码的在各段代码前用文字标明代码功能）
+[List Paragraph] 
+[List Paragraph] 
+[List Paragraph] 
+[List Paragraph] 
+[List Paragraph] 
+[List Paragraph] 
+[List Paragraph] 
+[List Paragraph] 
+[List Paragraph] 2、仿真波形（把ModelSim仿真波形截图粘贴进来）
+[Normal] 
+[Normal] 
+[Normal] 
+[Normal] 
+[Normal] 
+[Normal] 
+[Normal] 
+[Normal] 
+[Normal] 
+[Normal] 
+[Normal] 
+[Normal] 
+[Normal] 
+[Normal] 
+[Normal] 
+[Normal] 
+[Normal] 
+[Normal] 
+[Normal] 
+[Normal] 
+[Normal] 
+[Normal] 
+[Normal] 
+[Normal] 
+[Normal] 
+[Normal] 
+[Normal] 
+[Normal] 
+[Normal] 
+[Normal] 
+[Normal] 
+[Normal] 
+[Normal] 
+[Normal] 
+[List Paragraph] 3、仿真结果分析（用文字分析仿真结果，必要时可加图表帮助分析）
+[Normal] 
+[Normal] 
+[Normal] 
+[Normal] 
+[Normal] 
+[Normal] 实验报告说明：
+[List Paragraph] 一次实验使用两份报告(包括预习报告和实验记录及总结报告)，预习报告有四项，需在实验前完成，第五项在实验过程完成，第六~七项在实验后完成。页面如不够用，可插入“附页”
+[List Paragraph] 实验前，
+[List Paragraph] 填好“预习报告模板”的所有内容，按“实验时间_学号_实验编号”的文件名格式，将预习报告文件保存为pdf文件。文件名示例：“W1C3_2020115678_exp1_pr.pdf”，W1C3表示周1第3讲，exp1表示第1个实验，pr表示预习报告，中间用下划线分隔连接。
+[List Paragraph] 实验前1天需上传预习相关的文件到学习通
+[List Paragraph] 预习报告pdf文件
+[List Paragraph] Verilog HDL电路设计文件，按“实验时间_学号_实验编号”的文件名格式命名，文件名示例：“W1C3_2020115678_exp1.v”，W1C3表示周1第3讲，exp1表示课程的第1个实验，一次实验有多个文件的参照“W1C3_2020115678_exp1_2.v”命名，exp1_2表示实验1的第2个(子)文件，中间用下划线分隔连接。
+[List Paragraph] Verilog HDL电路测试文件（仿真测试代码），文件名示例：“W1C3_2020115678_exp1_test.v”，在电路设计名末尾加上test字段。
+[List Paragraph] 仿真结果文件（wlf格式），文件名示例：“W1C3_2020115678_exp1_test.wlf”。
+[List Paragraph] 填好“实验记录及总结报告模板”的第1页上的实验及个人信息，并在实验前打印此页，实验上课时带来。
+[List Paragraph] 实验完成后
+[List Paragraph] 实验验收通过，老师会在实验记录上签名。
+[List Paragraph] 学生完成实验后，将纸质实验记录页拍照，照片适当裁剪掉页面空白后替换实验记录及总结报告文档的第1页。
+[List Paragraph] 填写第六、七项内容，按“实验时间_学号_实验编号”的格式命名，将实验记录及总结报告文件保存为pdf文件。文件名示例：“W1C3_2020115678_exp1.pdf”，W1C3表示周1第3讲，exp1表示第1个实验，中间用下划线分隔连接。
+[List Paragraph] 在实验完成一周内（补做的实验在第15周周日前），将实验记录及总结报告上传到学习通。

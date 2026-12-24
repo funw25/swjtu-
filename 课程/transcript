@@ -1,0 +1,10 @@
+# help wave cursor add
+# Adds a new cursor at specified time and returns the name, number, and lock state of the newly added cursor
+# Usage: wave cursor add [-window <win>] [-time <time>] [-name <name>] [-lock <0|1>] 
+#  echo =====
+# =====
+#  help wave zoom range
+# Sets left and right edge of wave display to the specified start time and end time. If times are not specified, reports left and right edge times.
+# Usage: wave zoom range [-window <win>] [<start-time> <end-time>]
+# 
+# <EOF>

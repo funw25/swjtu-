@@ -1,0 +1,18 @@
+module w2c5_2025112297_exp3_2(codein, codeout);
+    input [2:0] codein;
+    output reg [6:0] codeout;
+
+    // 根据图2推导，假设 1 为亮，0 为灭。LED16对应codeout[6]，LED10对应codeout[0]
+    always @(*) begin
+        case (codein)
+            3'd0: codeout = 7'b1111100; // t0: LED16~12 亮
+            3'd1: codeout = 7'b0111110; // t1: LED15~11 亮
+            3'd2: codeout = 7'b0011111; // t2: LED14~10 亮
+            3'd3: codeout = 7'b0001111; // t3
+            3'd4: codeout = 7'b0000111; // t4
+            3'd5: codeout = 7'b0000011; // t5
+            3'd6: codeout = 7'b0000001; // t6
+            default: codeout = 7'b0000000;
+        endcase
+    end
+endmodule
