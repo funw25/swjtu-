@@ -1,0 +1,44 @@
+set_global_assignment -name FAMILY "Cyclone IV E"
+set_global_assignment -name DEVICE EP4CE6E22C8
+set_global_assignment -name TOP_LEVEL_ENTITY W2C5_2025112297_exp6
+set_global_assignment -name ORIGINAL_QUARTUS_VERSION 18.1.0
+set_global_assignment -name PROJECT_CREATION_TIME_DATE "NOV 15, 2026"
+
+# 四个源文件：顶层 + 3 个子模块（层次化设计）
+set_global_assignment -name VERILOG_FILE W2C5_2025112297_exp6.v
+set_global_assignment -name VERILOG_FILE W2C5_2025112297_exp6_1.v
+set_global_assignment -name VERILOG_FILE W2C5_2025112297_exp6_2.v
+set_global_assignment -name VERILOG_FILE W2C5_2025112297_exp6_3.v
+
+# 扫描时钟用实验箱可调时钟 CLK1
+set_location_assignment PIN_89 -to clk
+
+# 段选 a～g（数码管段信号，高电平点亮）
+set_location_assignment PIN_112 -to a
+set_location_assignment PIN_100 -to b
+set_location_assignment PIN_104 -to c
+set_location_assignment PIN_111 -to d
+set_location_assignment PIN_106 -to e
+set_location_assignment PIN_110 -to f
+set_location_assignment PIN_103 -to g
+
+# 位选：只用 SEG[2:0]，其余 5 位输出 0 关闭对应数码管
+set_location_assignment PIN_119 -to SEG[0]
+set_location_assignment PIN_126 -to SEG[1]
+set_location_assignment PIN_115 -to SEG[2]
+set_location_assignment PIN_125 -to SEG[3]
+set_location_assignment PIN_114 -to SEG[4]
+set_location_assignment PIN_121 -to SEG[5]
+set_location_assignment PIN_113 -to SEG[6]
+set_location_assignment PIN_120 -to SEG[7]
+
+set_global_assignment -name LAST_QUARTUS_VERSION "18.1.0 Lite Edition"
+set_global_assignment -name MIN_CORE_JUNCTION_TEMP 0
+set_global_assignment -name MAX_CORE_JUNCTION_TEMP 85
+set_global_assignment -name PARTITION_NETLIST_TYPE SOURCE -section_id Top
+set_global_assignment -name PARTITION_FITTER_PRESERVATION_LEVEL PLACEMENT_AND_ROUTING -section_id Top
+set_global_assignment -name PARTITION_COLOR 16764057 -section_id Top
+
+
+
+set_instance_assignment -name PARTITION_HIERARCHY root_partition -to | -section_id Top

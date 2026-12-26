@@ -1,0 +1,117 @@
+m255
+K4
+z2
+13
+!s112 1.1
+!i10d 8192
+!i10e 25
+!i10f 100
+cModel Technology
+Z0 dC:/Users/fnw/Desktop/shudianshiyan_3/exp6/sim
+vdata_mux
+Z1 !s110 1795521713
+!i10b 1
+!s100 9XFIFncC8UYoiJem9P0]32
+IAF^dV;6_HloBEe^65DA2@1
+Z2 VDg1SIo80bB@j0V0VzS_@n1
+R0
+w1795521404
+8../W2C5_2025112297_exp6_2.v
+F../W2C5_2025112297_exp6_2.v
+L0 12
+Z3 OV;L;10.5b;63
+r1
+!s85 0
+31
+Z4 !s108 1795521713.000000
+!s107 ../W2C5_2025112297_exp6_2.v|
+!s90 -reportprogress|300|-work|work|../W2C5_2025112297_exp6_2.v|
+!i113 1
+Z5 o-work work
+Z6 tCvgOpt 0
+vscan_counter
+R1
+!i10b 1
+!s100 ElHUhInNlaYeMWV=U0@jd0
+IkCVz6zin3A]9VJ<?Z9Ch20
+R2
+R0
+w1795449181
+8../W2C5_2025112297_exp6_1.v
+F../W2C5_2025112297_exp6_1.v
+L0 9
+R3
+r1
+!s85 0
+31
+R4
+!s107 ../W2C5_2025112297_exp6_1.v|
+!s90 -reportprogress|300|-work|work|../W2C5_2025112297_exp6_1.v|
+!i113 1
+R5
+R6
+vseg7_dec
+R1
+!i10b 1
+!s100 2RKgP2HV4i4X>bUdIM]RJ3
+I7gYH:oXk8=:m8f8VcFgWI1
+R2
+R0
+w1795449189
+8../W2C5_2025112297_exp6_3.v
+F../W2C5_2025112297_exp6_3.v
+L0 8
+R3
+r1
+!s85 0
+31
+R4
+!s107 ../W2C5_2025112297_exp6_3.v|
+!s90 -reportprogress|300|-work|work|../W2C5_2025112297_exp6_3.v|
+!i113 1
+R5
+R6
+vW2C5_2025112297_exp6
+R1
+!i10b 1
+!s100 5znhZ99J2mgj93NKPND;30
+I[FHd9:n@Q>BB2=B3bOeMT2
+R2
+R0
+w1795449180
+8../W2C5_2025112297_exp6.v
+F../W2C5_2025112297_exp6.v
+L0 17
+R3
+r1
+!s85 0
+31
+R4
+!s107 ../W2C5_2025112297_exp6.v|
+!s90 -reportprogress|300|-work|work|../W2C5_2025112297_exp6.v|
+!i113 1
+R5
+R6
+n@w2@c5_2025112297_exp6
+vW2C5_2025112297_exp6_test
+R1
+!i10b 1
+!s100 bZ=_JjXUAf[8SI5Ie_if80
+I]`::WSaCEeAi34Va4]9TU0
+R2
+R0
+w1795449286
+8../W2C5_2025112297_exp6_test.v
+F../W2C5_2025112297_exp6_test.v
+L0 15
+R3
+r1
+!s85 0
+31
+R4
+!s107 ../W2C5_2025112297_exp6_test.v|
+!s90 -reportprogress|300|-work|work|../W2C5_2025112297_exp6_test.v|
+!i113 1
+R5
+R6
+n@w2@c5_2025112297_exp6_test
