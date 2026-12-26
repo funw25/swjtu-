@@ -1,0 +1,61 @@
+# do sim.do
+# Start time: 20:57:37 on Nov 03,2026
+# vlog W2C5_2025112297_exp3_1.v W2C5_2025112297_exp3_2.v W2C5_2025112297_exp3_3.v W2C5_2025112297_exp3_test.v 
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# -- Compiling module W2C5_2025112297_exp3_1
+# -- Compiling module W2C5_2025112297_exp3_2
+# -- Compiling module W2C5_2025112297_exp3_3
+# -- Compiling module W2C5_2025112297_exp3_test
+# 
+# Top level modules:
+# 	W2C5_2025112297_exp3_test
+# End time: 20:57:37 on Nov 03,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# vsim -wlf W2C5_2025112297_exp3_test.wlf work.W2C5_2025112297_exp3_test 
+# Start time: 20:57:37 on Nov 03,2026
+# Loading work.W2C5_2025112297_exp3_test
+# Loading work.W2C5_2025112297_exp3_3
+# Loading work.W2C5_2025112297_exp3_1
+# Loading work.W2C5_2025112297_exp3_2
+# ** Warning: (vsim-WLF-5000) WLF file currently in use: W2C5_2025112297_exp3_test.wlf
+#           File in use by: fnw  Hostname: LAPTOP-3K18C6QT  ProcessID: 25212
+#           Attempting to use alternate WLF file "./wlftn1f523".
+# ** Warning: (vsim-WLF-5001) Could not open WLF file: W2C5_2025112297_exp3_test.wlf
+#           Using alternate file: ./wlftn1f523
+# configure wave not supported in batch mode
+# configure wave not supported in batch mode
+# configure wave not supported in batch mode
+# time=0 ns  en=0  Q=x  codeout=xxxxxxx
+# time=35 ns  en=1  Q=x  codeout=xxxxxxx
+# time=50 ns  en=1  Q=0  codeout=1111100
+# time=70 ns  en=1  Q=1  codeout=0111110
+# time=90 ns  en=1  Q=2  codeout=0011111
+# time=110 ns  en=1  Q=3  codeout=0001111
+# time=130 ns  en=1  Q=4  codeout=0000111
+# time=150 ns  en=1  Q=5  codeout=0000011
+# time=170 ns  en=1  Q=6  codeout=0000001
+# time=190 ns  en=1  Q=0  codeout=1111100
+# time=210 ns  en=1  Q=1  codeout=0111110
+# time=230 ns  en=1  Q=2  codeout=0011111
+# time=250 ns  en=1  Q=3  codeout=0001111
+# time=270 ns  en=1  Q=4  codeout=0000111
+# time=290 ns  en=1  Q=5  codeout=0000011
+# time=310 ns  en=1  Q=6  codeout=0000001
+# time=330 ns  en=1  Q=0  codeout=1111100
+# time=350 ns  en=1  Q=1  codeout=0111110
+# time=370 ns  en=1  Q=2  codeout=0011111
+# time=390 ns  en=1  Q=3  codeout=0001111
+# time=410 ns  en=1  Q=4  codeout=0000111
+# time=430 ns  en=1  Q=5  codeout=0000011
+# time=450 ns  en=1  Q=6  codeout=0000001
+# time=470 ns  en=1  Q=0  codeout=1111100
+# time=490 ns  en=1  Q=1  codeout=0111110
+# time=495 ns  en=0  Q=1  codeout=0111110
+# ** Note: $stop    : W2C5_2025112297_exp3_test.v(29)
+#    Time: 560 ns  Iteration: 0  Instance: /W2C5_2025112297_exp3_test
+# Break in Module W2C5_2025112297_exp3_test at W2C5_2025112297_exp3_test.v line 29
+# Stopped at W2C5_2025112297_exp3_test.v line 29
+# wave zoomfull not supported in batch mode
+#  quit -f
+# End time: 20:57:37 on Nov 03,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 2
