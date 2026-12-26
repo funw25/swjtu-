@@ -1,0 +1,34 @@
+|W2C5_2025112297_exp4
+clkin => Q[0]~reg0.CLK
+clkin => Q[1]~reg0.CLK
+clkin => Q[2]~reg0.CLK
+clkin => Q[3]~reg0.CLK
+clr => Q[0]~reg0.ACLR
+clr => Q[1]~reg0.ACLR
+clr => Q[2]~reg0.ACLR
+clr => Q[3]~reg0.ACLR
+load => Q.OUTPUTSELECT
+load => Q.OUTPUTSELECT
+load => Q.OUTPUTSELECT
+load => Q.OUTPUTSELECT
+en => Q.OUTPUTSELECT
+en => Q.OUTPUTSELECT
+en => Q.OUTPUTSELECT
+en => Q.OUTPUTSELECT
+en => co.IN1
+upd => comb.OUTPUTSELECT
+upd => comb.OUTPUTSELECT
+upd => comb.OUTPUTSELECT
+upd => comb.OUTPUTSELECT
+upd => co.OUTPUTSELECT
+d[0] => Q.DATAB
+d[1] => Q.DATAB
+d[2] => Q.DATAB
+d[3] => Q.DATAB
+Q[0] << Q[0]~reg0.DB_MAX_OUTPUT_PORT_TYPE
+Q[1] << Q[1]~reg0.DB_MAX_OUTPUT_PORT_TYPE
+Q[2] << Q[2]~reg0.DB_MAX_OUTPUT_PORT_TYPE
+Q[3] << Q[3]~reg0.DB_MAX_OUTPUT_PORT_TYPE
+co << co.DB_MAX_OUTPUT_PORT_TYPE
+
+
