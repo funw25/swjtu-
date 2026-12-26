@@ -1,0 +1,59 @@
+|W2C5_2025112297_exp6
+clk => clk.IN1
+a << seg7_dec:u_dec.seg
+b << seg7_dec:u_dec.seg
+c << seg7_dec:u_dec.seg
+d << seg7_dec:u_dec.seg
+e << seg7_dec:u_dec.seg
+f << seg7_dec:u_dec.seg
+g << seg7_dec:u_dec.seg
+SEG[0] << data_mux:u_mux.SEG
+SEG[1] << data_mux:u_mux.SEG
+SEG[2] << data_mux:u_mux.SEG
+SEG[3] << data_mux:u_mux.SEG
+SEG[4] << data_mux:u_mux.SEG
+SEG[5] << data_mux:u_mux.SEG
+SEG[6] << data_mux:u_mux.SEG
+SEG[7] << data_mux:u_mux.SEG
+
+
+|W2C5_2025112297_exp6|scan_counter:u_scan
+clk => cnt[0]~reg0.CLK
+clk => cnt[1]~reg0.CLK
+cnt[0] <= cnt[0]~reg0.DB_MAX_OUTPUT_PORT_TYPE
+cnt[1] <= cnt[1]~reg0.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|W2C5_2025112297_exp6|data_mux:u_mux
+cnt[0] => Decoder0.IN1
+cnt[0] => Y[1].DATAIN
+cnt[1] => Decoder0.IN0
+cnt[1] => Y[0].DATAIN
+Y[0] <= cnt[1].DB_MAX_OUTPUT_PORT_TYPE
+Y[1] <= cnt[0].DB_MAX_OUTPUT_PORT_TYPE
+Y[2] <= Decoder0.DB_MAX_OUTPUT_PORT_TYPE
+Y[3] <= Decoder0.DB_MAX_OUTPUT_PORT_TYPE
+SEG[0] <= Decoder0.DB_MAX_OUTPUT_PORT_TYPE
+SEG[1] <= Decoder0.DB_MAX_OUTPUT_PORT_TYPE
+SEG[2] <= Decoder0.DB_MAX_OUTPUT_PORT_TYPE
+SEG[3] <= <GND>
+SEG[4] <= <GND>
+SEG[5] <= <GND>
+SEG[6] <= <GND>
+SEG[7] <= <GND>
+
+
+|W2C5_2025112297_exp6|seg7_dec:u_dec
+Y[0] => Decoder0.IN3
+Y[1] => Decoder0.IN2
+Y[2] => Decoder0.IN1
+Y[3] => Decoder0.IN0
+seg[0] <= WideOr6.DB_MAX_OUTPUT_PORT_TYPE
+seg[1] <= WideOr5.DB_MAX_OUTPUT_PORT_TYPE
+seg[2] <= WideOr4.DB_MAX_OUTPUT_PORT_TYPE
+seg[3] <= WideOr3.DB_MAX_OUTPUT_PORT_TYPE
+seg[4] <= WideOr2.DB_MAX_OUTPUT_PORT_TYPE
+seg[5] <= WideOr1.DB_MAX_OUTPUT_PORT_TYPE
+seg[6] <= WideOr0.DB_MAX_OUTPUT_PORT_TYPE
+
+
