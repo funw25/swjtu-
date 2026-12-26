@@ -1,0 +1,20 @@
+ModelSim 命令行复现记录（vsim -c，Intel FPGA Starter Edition 10.5b）
+被测模块 W2C5_2025112297_exp5，测试文件 W2C5_2025112297_exp5_test
+仿真时长 10 ms，clk_in 周期 40 ns（25 MHz）
+
+# vsim -c -do "run -all; quit -f" W2C5_2025112297_exp5_test
+# Loading work.W2C5_2025112297_exp5_test
+# Loading work.W2C5_2025112297_exp5
+# run -all
+# t=435380 ns  sel=0  T=435360 ns  f=2296.9497 Hz  Th=304760 ns  D=70.0018%
+# t=870740 ns  sel=0  T=435360 ns  f=2296.9497 Hz  Th=304760 ns  D=70.0018%
+# t=1306100 ns  sel=0  T=435360 ns  f=2296.9497 Hz  Th=304760 ns  D=70.0018%
+# t=4673100 ns  sel=1  T=3367000 ns  f=297.0003 Hz  Th=2356920 ns  D=70.0006%
+# t=8040100 ns  sel=1  T=3367000 ns  f=297.0003 Hz  Th=2356920 ns  D=70.0006%
+# ** Note: $stop    : W2C5_2025112297_exp5_test.v(48)
+#    Time: 10 ms  Iteration: 0  Instance: /W2C5_2025112297_exp5_test
+# Errors: 0, Warnings: 0
+
+结论：sel=0 档 T=435 360 ns、f=2296.9497 Hz、Th=304 760 ns、D=70.0018%；
+      sel=1 档 T=3 367 000 ns、f=297.0003 Hz、Th=2 356 920 ns、D=70.0006%。
+      两档与手算值（10884×40 ns、7619×40 ns、84175×40 ns、58923×40 ns）完全一致。

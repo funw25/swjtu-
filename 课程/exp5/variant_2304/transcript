@@ -1,0 +1,17 @@
+# vsim -c -do "run -all; quit -f" W2C5_2025112304_exp5_test 
+# Start time: 21:36:44 on Nov 17,2026
+# Loading work.W2C5_2025112304_exp5_test
+# Loading work.W2C5_2025112304_exp5
+# run -all
+# t=434060 ns  sel=0  T=434040 ns  f=2303.9351 Hz  Th=303840 ns  D=70.0028%
+# t=868100 ns  sel=0  T=434040 ns  f=2303.9351 Hz  Th=303840 ns  D=70.0028%
+# t=1302140 ns  sel=0  T=434040 ns  f=2303.9351 Hz  Th=303840 ns  D=70.0028%
+# t=4591620 ns  sel=1  T=3289480 ns  f=303.9994 Hz  Th=2302640 ns  D=70.0001%
+# t=7881100 ns  sel=1  T=3289480 ns  f=303.9994 Hz  Th=2302640 ns  D=70.0001%
+# ** Note: $stop    : W2C5_2025112304_exp5_test.v(52)
+#    Time: 10 ms  Iteration: 0  Instance: /W2C5_2025112304_exp5_test
+# Break in Module W2C5_2025112304_exp5_test at W2C5_2025112304_exp5_test.v line 52
+# Stopped at W2C5_2025112304_exp5_test.v line 52
+#  quit -f
+# End time: 21:36:44 on Nov 17,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
