@@ -1,0 +1,60 @@
+// ==========================================================
+// 实验 4  十进制可逆计数器  测试文件
+// 文件：W2C5_2025112297_exp4_test.v
+// 激励覆盖：异步清零、加计数循环、使能保持、方向切换、
+//           减计数循环、同步置数
+// ==========================================================
+`timescale 1ns/1ps
+
+module W2C5_2025112297_exp4_test;
+
+    reg        clkin;
+    reg        clr;
+    reg        load;
+    reg        en;
+    reg        upd;
+
+    wire [3:0] Q;
+    wire       co;
+
+    // 例化被测电路
+    W2C5_2025112297_exp4 uut (
+        .clkin (clkin),
+        .clr   (clr),
+        .load  (load),
+        .en    (en),
+        .upd   (upd),
+        .Q     (Q),
+        .co    (co)
+    );
+
+    // 周期 20 ns 的时钟，上升沿在 10 ns、30 ns、50 ns …
+    initial clkin = 1'b0;
+    always #10 clkin = ~clkin;
+
+    // 激励序列
+    initial begin
+        clr  = 1'b0;
+        load = 1'b0;
+        en   = 1'b0;
+        upd  = 1'b1;              // 先做加计数
+        #5   clr  = 1'b1;         // 5 ns   异步清零
+        #30  clr  = 1'b0;         // 35 ns  撤销清零
+        #5   en   = 1'b1;         // 40 ns  使能，加计数
+        #212 en   = 1'b0;         // 252 ns 关闭使能，观察保持
+        #10  upd  = 1'b0;         // 262 ns 切换为减计数
+        #10  en   = 1'b1;         // 272 ns 重新使能，减计数
+        #228 en   = 1'b0;         // 500 ns 关闭使能，观察保持
+        #12  load = 1'b1;         // 512 ns 同步置数
+        #33  load = 1'b0;         // 545 ns 撤销置数
+        #10  en   = 1'b1;         // 555 ns 重新使能
+        #125 $stop;               // 680 ns 结束仿真
+    end
+
+    // 每个时钟沿打印一行，便于与波形逐拍核对
+    always @(posedge clkin) begin
+        #1 $display("time=%0d ns  upd=%b en=%b load=%b clr=%b Q=%2d co=%b",
+                    $time, upd, en, load, clr, Q, co);
+    end
+
+endmodule

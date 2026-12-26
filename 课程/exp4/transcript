@@ -1,0 +1,49 @@
+# vsim -c -do "vcd file exp4.vcd; vcd add -r /W2C5_2025112297_exp4_test/*; run -all; quit -f" work.W2C5_2025112297_exp4_test 
+# Start time: 19:45:03 on Nov 10,2026
+# Loading work.W2C5_2025112297_exp4_test
+# Loading work.W2C5_2025112297_exp4
+# vcd file exp4.vcd
+#  vcd add -r /W2C5_2025112297_exp4_test/*
+#  run -all
+# time=11 ns  upd=1 en=0 load=0 clr=1 d= 1 Q= 0 co=0
+# time=31 ns  upd=1 en=0 load=0 clr=1 d= 1 Q= 0 co=0
+# time=51 ns  upd=1 en=1 load=0 clr=0 d= 1 Q= 1 co=0
+# time=71 ns  upd=1 en=1 load=0 clr=0 d= 1 Q= 2 co=0
+# time=91 ns  upd=1 en=1 load=0 clr=0 d= 1 Q= 3 co=0
+# time=111 ns  upd=1 en=1 load=0 clr=0 d= 1 Q= 4 co=0
+# time=131 ns  upd=1 en=1 load=0 clr=0 d= 1 Q= 5 co=0
+# time=151 ns  upd=1 en=1 load=0 clr=0 d= 1 Q= 6 co=0
+# time=171 ns  upd=1 en=1 load=0 clr=0 d= 1 Q= 7 co=0
+# time=191 ns  upd=1 en=1 load=0 clr=0 d= 1 Q= 8 co=0
+# time=211 ns  upd=1 en=1 load=0 clr=0 d= 1 Q= 9 co=0
+# time=231 ns  upd=1 en=1 load=0 clr=0 d= 1 Q=10 co=1
+# time=251 ns  upd=1 en=1 load=0 clr=0 d= 1 Q= 1 co=0
+# time=271 ns  upd=0 en=0 load=0 clr=0 d= 1 Q= 1 co=0
+# time=291 ns  upd=0 en=1 load=0 clr=0 d= 1 Q=10 co=0
+# time=311 ns  upd=0 en=1 load=0 clr=0 d= 1 Q= 9 co=0
+# time=331 ns  upd=0 en=1 load=0 clr=0 d= 1 Q= 8 co=0
+# time=351 ns  upd=0 en=1 load=0 clr=0 d= 1 Q= 7 co=0
+# time=371 ns  upd=0 en=1 load=0 clr=0 d= 1 Q= 6 co=0
+# time=391 ns  upd=0 en=1 load=0 clr=0 d= 1 Q= 5 co=0
+# time=411 ns  upd=0 en=1 load=0 clr=0 d= 1 Q= 4 co=0
+# time=431 ns  upd=0 en=1 load=0 clr=0 d= 1 Q= 3 co=0
+# time=451 ns  upd=0 en=1 load=0 clr=0 d= 1 Q= 2 co=0
+# time=471 ns  upd=0 en=1 load=0 clr=0 d= 1 Q= 1 co=1
+# time=491 ns  upd=0 en=1 load=0 clr=0 d= 1 Q=10 co=0
+# time=511 ns  upd=0 en=0 load=0 clr=0 d= 1 Q=10 co=0
+# time=531 ns  upd=0 en=0 load=1 clr=0 d= 5 Q= 5 co=0
+# time=551 ns  upd=0 en=0 load=0 clr=0 d= 5 Q= 5 co=0
+# time=571 ns  upd=0 en=1 load=0 clr=0 d= 5 Q= 4 co=0
+# time=591 ns  upd=0 en=1 load=0 clr=0 d= 5 Q= 3 co=0
+# time=611 ns  upd=0 en=1 load=0 clr=0 d= 5 Q= 2 co=0
+# time=631 ns  upd=0 en=1 load=0 clr=0 d= 5 Q= 1 co=1
+# time=651 ns  upd=0 en=1 load=0 clr=0 d= 5 Q=10 co=0
+# time=671 ns  upd=0 en=0 load=1 clr=0 d=12 Q=12 co=0
+# time=691 ns  upd=0 en=0 load=1 clr=0 d=12 Q=12 co=0
+# time=711 ns  upd=0 en=1 load=0 clr=0 d=12 Q= 1 co=1
+# time=731 ns  upd=0 en=1 load=0 clr=0 d=12 Q=10 co=0
+# time=751 ns  upd=0 en=1 load=0 clr=0 d=12 Q= 9 co=0
+# time=771 ns  upd=0 en=1 load=0 clr=0 d=12 Q= 8 co=0
+# ** Note: $stop    : W2C5_2025112297_exp4_test.v(51)
+#    Time: 780 ns  Iteration: 0  Instance: /W2C5_2025112297_exp4_test
+# Break in Module W2C5_2025112297_exp4_test at W2C5_2025112297_exp4_test.v line 51
